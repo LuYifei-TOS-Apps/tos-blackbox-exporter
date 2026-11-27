@@ -1,0 +1,33 @@
+{
+  "id": "blackbox-exporter",
+  "recipe": "blackbox-exporter-v1",
+  "version": "0.29.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-blackbox-exporter#readme",
+  "official": "https://github.com/prometheus/blackbox_exporter",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Blackbox Exporter",
+      "auth": "The Prometheus Authors",
+      "descript": "Measure endpoint availability and return probe metrics for Prometheus.",
+      "important": "Binds to NAS loopback port 19233. Give probe access only to trusted monitoring clients.",
+      "release_note": "First TOS release with the upstream probe configuration and local HTTP monitoring."
+    },
+    "zh-cn": {
+      "name": "Blackbox Exporter",
+      "auth": "Prometheus 项目贡献者",
+      "descript": "测量服务可用性，并向 Prometheus 提供探针指标。",
+      "important": "绑定 NAS 本机回环端口 19233。仅向受信任的监控客户端开放探针接口。",
+      "release_note": "首次发布 TOS 版本，使用上游探针配置，提供本地 HTTP 监测。"
+    },
+    "zh-hk": {
+      "name": "Blackbox Exporter",
+      "auth": "Prometheus 專案貢獻者",
+      "descript": "測量服務可用性，並向 Prometheus 提供探測指標。",
+      "important": "綁定 NAS 本機迴環連接埠 19233。僅向受信任的監控用戶端開放探測介面。",
+      "release_note": "首次發佈 TOS 版本，使用上游探測設定，提供本機 HTTP 監測。"
+    }
+  }
+}
